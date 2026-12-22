@@ -53,7 +53,7 @@ Helping businesses scale with custom web apps, AI integrations, and workflow aut
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/umarhayat5830](https://linkedin.com/in/umarhayat5830)
 - **Email:** umarhayyat5830@gmail.com
-- **Location:** Jhelum, Pakistan (Open to Remote)
+- **Location:** Jhelum,Pakistan (Open to Remote)
 
 ---
 
