@@ -42,14 +42,14 @@
 
 ## 👨‍💻 About Me
 
-name: Umar Hayat
+Name: Umar Hayat
 location: Jhelum, Pakistan 🇵🇰
-degree: BS in Computer Science
-focus:
-  - Full-Stack Web, WordPress, WooCommerce & Shopify
+Degree: BS in Computer Science
+ Focus:
+  - AI Powered Full-Stack Web, WordPress, WooCommerce & Shopify
   - AI Automation, Workflows & RAG Assistants
   - Defensive Cybersecurity & Tier 1 SOC Labs (TryHackMe)
-shipping_now:
+## Recent Projects: 
   - Personal_RAG_Ai & AI Lead Tracking Automation
   - Desi Fitness, Diet, Walk & Calorie Tracker MVP
   - Multi-tenant AI Voice Receptionist Prototypes
@@ -94,7 +94,7 @@ working_style: Fixed-rate scope, clear milestones, fast execution
 ### 📊 GitHub Stats
 ![Umar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Umarhayat08&show_icons=true&theme=tokyonight&hide_border=true)
 
-<!--
+
 **Umarhayat08/Umarhayat08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
