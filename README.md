@@ -42,7 +42,6 @@
 
 ## 👨‍💻 About Me
 
-```yaml
 name: Umar Hayat
 location: Jhelum, Pakistan 🇵🇰
 degree: BS in Computer Science
