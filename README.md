@@ -1,25 +1,60 @@
-# Hi there, I'm Umar Hayat 👋
+<!-- Animated Wave Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=215&section=header&text=Umar%20Hayat&fontSize=70&fontColor=00F2FE&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Automation%20Builder%20%E2%80%A2%20SOC%20Analyst%20Trainee&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="Umar Hayat Header" />
+</div>
 
-**Full-Stack Web Developer & AI Automation Builder**  
-Helping businesses scale with custom web apps, AI integrations, and workflow automations.
+<!-- Typing Animation -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&multiline=false&width=760&lines=Building+AI+Automation+%26+RAG+Pipelines+%F0%9F%A4%96;Full-Stack+Web,+WordPress+%26+Shopify+Developer+%F0%9F%92%BB;Defensive+Cybersecurity+%26+Tier+1+SOC+Labs+%F0%9F%9B%A1%EF%B8%8F;Fixed-Rate+Delivery+%E2%80%A2+Clean+Architecture+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- Top Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Umarhayat08&label=Profile%20Views&color=00F2FE&style=for-the-badge&labelColor=0F2027" alt="Profile Views" />
+  <a href="https://github.com/Umarhayat08?tab=followers">
+    <img src="https://img.shields.io/github/followers/Umarhayat08?label=Followers&style=for-the-badge&color=00F2FE&labelColor=0F2027" alt="Followers" />
+  </a>
+  <a href="https://github.com/Umarhayat08?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Umarhayat08?affiliations=OWNER&label=Stars&style=for-the-badge&color=00F2FE&labelColor=0F2027" alt="Stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Contracts-Fixed--Rate-00F2FE?style=for-the-badge&labelColor=0F2027" alt="Fixed Rate" />
+</p>
+
+<!-- Social Links -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/umar-hayat/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Umarhayat08" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://umarhayat.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00F2FE?style=for-the-badge&logo=googlechrome&logoColor=0F2027" alt="Portfolio" />
+  </a>
+  <a href="https://www.fiverr.com/omarhayaat" target="_blank">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
+  </a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **Frontend:** React, Vite, Tailwind CSS, HTML5, CSS3, JavaScript
-- **Backend & APIs:** Node.js, Python, REST APIs, OpenAI / Gemini APIs
-- **Automation & Ops:** n8n, Make, Git & GitHub, Linux CLI
-- **Learning & Labs:** Cybersecurity & Digital Forensics (TryHackMe)
+## 👨‍💻 About Me
 
----
-
-### 🚀 Featured Projects
-- **[ProposalCraft AI](https://github.com/Umarhayat08/Proposalcraft)** — AI-powered SaaS proposal generator built with React, Vite, Tailwind CSS, and the Gemini API.
-- **[Personal RAG AI](https://github.com/Umarhayat08/Personal_RAG_Ai)** — Retrieval-augmented generation / AI assistant workflow prototype.
-- **[Portfolio Website](https://github.com/Umarhayat08/umar-hayat-portfolio)** — Personal portfolio built with HTML, CSS, and JavaScript.
-
----
----
+```yaml
+name: Umar Hayat
+location: Jhelum, Pakistan 🇵🇰
+degree: BS in Computer Science
+focus:
+  - Full-Stack Web, WordPress, WooCommerce & Shopify
+  - AI Automation, Workflows & RAG Assistants
+  - Defensive Cybersecurity & Tier 1 SOC Labs (TryHackMe)
+shipping_now:
+  - Personal_RAG_Ai & AI Lead Tracking Automation
+  - Desi Fitness, Diet, Walk & Calorie Tracker MVP
+  - Multi-tenant AI Voice Receptionist Prototypes
+working_style: Fixed-rate scope, clear milestones, fast execution
 
 ### 📊 GitHub Stats & Most Used Tech Stack
 
