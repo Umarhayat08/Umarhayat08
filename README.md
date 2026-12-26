@@ -1,8 +1,40 @@
-<a href="https://www.fiverr.com/omarhayaat" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
+<!-- Animated Wave Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121216,55:0F3D3E,100:00B894&height=215&section=header&text=Umar%20Hayat&fontSize=70&fontColor=A8FFEA&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Automation%20Builder%20%E2%80%A2%20SOC%20Analyst%20Trainee&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="Umar Hayat Header" />
+</div>
+
+<!-- Typing Animation -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5A0&center=true&vCenter=true&multiline=false&width=760&lines=Building+AI+Automation+%26+RAG+Pipelines+%F0%9F%A4%96;Full-Stack+Web,+WordPress+%26+Shopify+Developer+%F0%9F%92%BB;Defensive+Cybersecurity+%26+Tier+1+SOC+Labs+%F0%9F%9B%A1%EF%B8%8F;Fixed-Rate+Delivery+%E2%80%A2+Clean+Architecture+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
+</div>
+
+<!-- Top Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Umarhayat08&label=Profile%20Views&color=00B894&style=for-the-badge&labelColor=121216" alt="Profile Views" />
+  <a href="https://github.com/Umarhayat08?tab=followers">
+    <img src="https://img.shields.io/github/followers/Umarhayat08?label=Followers&style=for-the-badge&color=FF9F43&labelColor=121216" alt="Followers" />
+  </a>
+  <a href="https://github.com/Umarhayat08?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Umarhayat08?affiliations=OWNER&label=Stars&style=for-the-badge&color=00B894&labelColor=121216" alt="Stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Contracts-Fixed--Rate-FF9F43?style=for-the-badge&labelColor=121216" alt="Fixed Rate" />
+</p>
+
+<!-- Social Links -->
+<p align="center">
   <a href="https://www.linkedin.com/in/umarhayat5830/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Umarhayat08" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00E5A0" alt="GitHub" />
+  </a>
+  <a href="https://umarhayat.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00B894?style=for-the-badge&logo=googlechrome&logoColor=121216" alt="Portfolio" />
+  </a>
+  <a href="https://www.fiverr.com/omarhayaat" target="_blank">
+    <img src="https://img.shields.io/badge/Fiverr-FF9F43?style=for-the-badge&logo=fiverr&logoColor=121216" alt="Fiverr" />
   </a>
 </p>
 
