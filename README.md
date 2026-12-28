@@ -42,9 +42,9 @@
 
 ✨ ABOUT ME
 
-Crafting modern, interactive digital experiences with code, AI, motion, and clean product architecture.
+   Crafting modern, interactive digital experiences with code, AI, motion, and clean product architecture.
 
-🔭 Currently building PulseFuel AI (adaptive diet and fitness mobile app) and Restaurant QR (multi-tenant QR ordering and live Kitchen Display SaaS).
+🔭 Currently building PulseFuel AI (adaptive diet and fitness mobile app) and Restaurant QR (multi-tenant QR ordering and live Kitchen       Display SaaS).
 
 💡 Focused on full-stack web apps, cross-platform mobile MVPs, real-time systems, and AI-assisted workflows.
 
