@@ -1,6 +1,6 @@
 <!-- ================================================================== -->
 <!--   GITHUB PROFILE README FOR @Umarhayat08                           -->
-<!--   Plain & query params and XML-safe SVG text (no & in SVG titles)  -->
+<!--   Plain & query params and XML-safe SVG text (no & in SVG titles)    -->
 <!-- ================================================================== -->
 
 <div align="center">
