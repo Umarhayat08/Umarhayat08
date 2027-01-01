@@ -17,7 +17,7 @@
 
 <br />
 
-<!-- Status Pill Badge -->
+<!--Status Pill Badge-->
 <a href="https://github.com/Umarhayat08">
 <img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-06b6d4?style=for-the-badge&labelColor=7c3aed" alt="Open to Collaborations" />
 </a>
